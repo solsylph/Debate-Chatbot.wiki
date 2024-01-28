@@ -1,5 +1,11 @@
 Welcome to the Debate-Chatbot wiki! Here you will find information about our project. 
 
+# OUR MISSION
+Our team’s objective is to build an AI-powered system which encourages learning about
+opinions which differ from your own. The system is a mix of a chatbot a user can debate with, an
+interactive real-time generated diagram which highlights takeaways from a live discussion, and
+a recommendation system which generates topics that a user may be willing to learn more
+about which align with their interests.
    
 # BUSINESS PROBLEM:
 The technological age has forevermore changed society through its ability to connect and disconnect people. This becomes especially obvious through watching how modern media has the ability to polarize a population by omitting some pieces of information while emphasizing others. 
