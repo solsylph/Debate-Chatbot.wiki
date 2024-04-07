@@ -1,0 +1,6 @@
+The main objective for this project was to create a working prototype of a debate chatbot.
+The project's goal involved integrating AI models to simulate debate scenarios, where users can engage in and learn about argumentation techniques. 
+
+Our Chatbot demo which took place during the first week of April implemented some different technologies in order to extract information from an excerpt of text and answer user questions. Our frontend was created using React and the backend was implemented using Python. The model showcased in our demo implements RAG using NLTK for keyword generation, and it also ignores text which is irrelevant to the topics being discussed. The dynamic display updates in real time and establishes connections between the relevance of subjects discussed. 
+
+Although we performed the demo using the OpenAI GPT-4 model, we also created four different open-source models which were viable candidates. The GPT connection was a substitution for these aforementioned models, and we were only short of implementing them because of a lack of computational resources and accessibility to create endpoints for these models in the cloud. You can find more detailed information about our selection of fine tuned models in the ‘OPEN SOURCE MODELS’ subsection.
